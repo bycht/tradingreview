@@ -6,7 +6,7 @@
 
 自动化验证使用真实 Pi 执行循环、模拟模型提供方与模拟金融接口。2026-10-21 已使用获准的扶摇凭证验证 10 根真实历史日 K，并通过自动取证工具保存 2 条真实资讯证据；详见 [金融连接验收](verification/2026-10-21-financial-connection.md)。模型订阅及其他外部服务的验证范围见 [AI 验证说明](docs/AI_VALIDATION.md)。
 
-界面采用浅灰背景、两个白色圆角面板和左上角可选头像。侧栏支持折叠与拖动调整宽度，主区保留单列对话、底部输入框和共享交易 K 线。可见界面不展示品牌顶栏。公共组件基于 `@okht/huikan-design-system` 0.2.0，源码见 [Design System](https://github.com/okht/huikan-design-system)；本产品保留用户确认的局部样式。参考来源和实施记录见 [工作区调整](verification/2026-10-22-workspace-shell.md) 与 [控件调整](verification/2026-10-22-ui-controls.md)。
+界面采用浅灰背景、两个白色圆角面板和左上角可选头像。侧栏支持折叠与拖动调整宽度，主区保留单列对话、底部输入框和共享交易 K 线。可见界面不展示品牌顶栏。公共组件基于 `@okht/huikan-design-system` 0.2.0，源码见 [Design System](https://github.com/bycht/huikan-design-system)；本产品保留用户确认的局部样式。参考来源和实施记录见 [工作区调整](verification/2026-10-22-workspace-shell.md) 与 [控件调整](verification/2026-10-22-ui-controls.md)。
 
 ## 在线体验与版本说明
 

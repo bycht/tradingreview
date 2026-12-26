@@ -8,9 +8,9 @@
   <p>
     <a href="https://tradingreview.cht.me/quick"><b>Quick Demo</b></a> ·
     <a href="https://tradingreview.cht.me/">Full App</a> ·
-    <a href="https://okht.github.io/tradingreview/">Product Tour</a> ·
-    <a href="https://okht.github.io/tradingreview/presentation.html">Slide Deck</a> ·
-    <a href="https://okht.github.io/tradingreview/presentation.pptx">Download PowerPoint</a>
+    <a href="https://bycht.github.io/tradingreview/">Product Tour</a> ·
+    <a href="https://bycht.github.io/tradingreview/presentation.html">Slide Deck</a> ·
+    <a href="https://bycht.github.io/tradingreview/presentation.pptx">Download PowerPoint</a>
   </p>
 </div>
 
@@ -24,41 +24,41 @@ Start with a single trade or a group of trades, investigate what happened, and t
 
 ## Product Preview
 
-These six slides from the [product presentation](https://okht.github.io/tradingreview/presentation.html) show the core workflow using screenshots of the application. Click an image to open the corresponding slide. The product interface and presentation shown in the screenshots are in Chinese.
+These six slides from the [product presentation](https://bycht.github.io/tradingreview/presentation.html) show the core workflow using screenshots of the application. Click an image to open the corresponding slide. The product interface and presentation shown in the screenshots are in Chinese.
 
 <table>
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://okht.github.io/tradingreview/presentation.html#4"><img src="docs/images/slides/trade-import.png" alt="Trade import with source records, individual trade checks, and confirmation before review" width="480"></a>
+      <a href="https://bycht.github.io/tradingreview/presentation.html#4"><img src="docs/images/slides/trade-import.png" alt="Trade import with source records, individual trade checks, and confirmation before review" width="480"></a>
       <br><b>Import and Verify Trades</b>
       <br><sub>Normalize transaction fields and check or edit each record before confirming.</sub>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://okht.github.io/tradingreview/presentation.html#7"><img src="docs/images/slides/decision-suggestions.png" alt="Inline suggestions for decision context that can be accepted with Tab and edited" width="480"></a>
+      <a href="https://bycht.github.io/tradingreview/presentation.html#7"><img src="docs/images/slides/decision-suggestions.png" alt="Inline suggestions for decision context that can be accepted with Tab and edited" width="480"></a>
       <br><b>Reconstruct Decision Context</b>
       <br><sub>Review suggested reasons and plans, accept them with Tab, and refine them in your own words.</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://okht.github.io/tradingreview/presentation.html#9"><img src="docs/images/slides/ai-review.png" alt="AI review with trade facts, interpretations, suggestions, and expandable evidence sources" width="480"></a>
+      <a href="https://bycht.github.io/tradingreview/presentation.html#9"><img src="docs/images/slides/ai-review.png" alt="AI review with trade facts, interpretations, suggestions, and expandable evidence sources" width="480"></a>
       <br><b>Review with Evidence</b>
       <br><sub>Inspect calculated trade facts, AI interpretations, and suggestions alongside their sources.</sub>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://okht.github.io/tradingreview/presentation.html#10"><img src="docs/images/slides/method-improvement.png" alt="Original and revised trading rules saved as separate method versions" width="480"></a>
+      <a href="https://bycht.github.io/tradingreview/presentation.html#10"><img src="docs/images/slides/method-improvement.png" alt="Original and revised trading rules saved as separate method versions" width="480"></a>
       <br><b>Refine Trading Methods</b>
       <br><sub>Keep the original method, make each proposed change explicit, and save a new version.</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://okht.github.io/tradingreview/presentation.html#12"><img src="docs/images/slides/backtest-comparison.png" alt="Backtest comparison of original and revised methods using the same data and assumptions" width="480"></a>
+      <a href="https://bycht.github.io/tradingreview/presentation.html#12"><img src="docs/images/slides/backtest-comparison.png" alt="Backtest comparison of original and revised methods using the same data and assumptions" width="480"></a>
       <br><b>Compare Backtests</b>
       <br><sub>Compare returns, drawdowns, and execution using the same data, capital, and cost settings.</sub>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://okht.github.io/tradingreview/presentation.html#13"><img src="docs/images/slides/pre-trade-checklist.png" alt="Reusable pre-trade checklist with trigger conditions, actions, and exceptions" width="480"></a>
+      <a href="https://bycht.github.io/tradingreview/presentation.html#13"><img src="docs/images/slides/pre-trade-checklist.png" alt="Reusable pre-trade checklist with trigger conditions, actions, and exceptions" width="480"></a>
       <br><b>Build Pre-Trade Checklists</b>
       <br><sub>Capture lessons as trigger conditions, concrete actions, and exceptions for future decisions.</sub>
     </td>
@@ -73,7 +73,7 @@ Demo cases use real stock identifiers with simulated trades, market prices, and 
 |---|---|
 | [Quick Demo](https://tradingreview.cht.me/quick) | Explore a prepared case, read the saved AI review, inspect citations, edit checklists, and rerun backtests. |
 | [Full App](https://tradingreview.cht.me/) | Connect your own model, import trades, and complete the review workflow from the beginning. |
-| [Product Tour](https://okht.github.io/tradingreview/) | Browse a visual walkthrough of the product. |
+| [Product Tour](https://bycht.github.io/tradingreview/) | Browse a visual walkthrough of the product. |
 
 For a three-to-five-minute introduction, open the quick demo and:
 
@@ -89,7 +89,7 @@ The prepared review can be read immediately. Generating new AI responses require
 Requires **Node.js 22.19 or later** and npm.
 
 ```sh
-git clone https://github.com/okht/tradingreview.git
+git clone https://github.com/bycht/tradingreview.git
 cd tradingreview/prototype
 npm ci
 npm run dev
@@ -120,8 +120,8 @@ The prepared case has recorded validation of the AI review, method refinement, b
 
 ## Presentations
 
-- [Scrolling product tour](https://okht.github.io/tradingreview/)
-- [18-slide presentation](https://okht.github.io/tradingreview/presentation.html)
-- [Download the PowerPoint deck](https://okht.github.io/tradingreview/presentation.pptx)
+- [Scrolling product tour](https://bycht.github.io/tradingreview/)
+- [18-slide presentation](https://bycht.github.io/tradingreview/presentation.html)
+- [Download the PowerPoint deck](https://bycht.github.io/tradingreview/presentation.pptx)
 
 The presentation assets preserve the original screenshot resolution, proportions, rounded corners, and shadows. PowerPoint slides use exported images; use the Slidev source to edit the layouts.

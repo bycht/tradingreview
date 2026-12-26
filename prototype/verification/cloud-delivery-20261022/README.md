@@ -4,7 +4,7 @@
 
 - 完整版：https://tradingreview.cht.me/
 - 快速体验版：https://tradingreview.cht.me/quick
-- 源码：https://github.com/okht/tradingreview
+- 源码：https://github.com/bycht/tradingreview
 
 ## 自动化与接口
 
